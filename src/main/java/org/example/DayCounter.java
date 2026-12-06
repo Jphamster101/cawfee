@@ -3,7 +3,7 @@ package org.example;
 public class DayCounter {
     public static void main(String[] args) {
         int yearIn = 2026;
-        int monthIn = 4;
+        int monthIn = 6;
         if (args.length > 0) {
             monthIn = Integer.parseInt(args[0]);
         }
@@ -19,6 +19,7 @@ public class DayCounter {
             case 1:
             case 3:
             case 5:
+            case 6:
             case 7:
             case 8:
             case 10:
